@@ -1,4 +1,4 @@
-# Breast Cancer Dataset Analysis
+# Breast Cancer Data Analysis
 ## Overview
 
 This repository contains the Breast Cancer Dataset along with its metadata description and supporting materials for analysis. The dataset is designed for classification tasks, particularly predicting recurrence of breast cancer based on clinical and demographic features.
