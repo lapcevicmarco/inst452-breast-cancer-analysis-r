@@ -148,3 +148,8 @@ Used for educational and research purposes in classification problems
 
 ### Authors
 - Marco A. Lapcevic (Liaison)
+- Jacklyn Dang
+- Gabriella Jarboe
+- Khadija Wane
+- Yash Khanna
+- Deena Habash
